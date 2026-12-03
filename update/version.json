@@ -1,9 +1,9 @@
 {
- "version": "1.14.2",
- "game": "game-1.14.2.zip",
- "game_sha256": "f1189ce1c481806c4c712d88b0e15e9a8525318ae98cbc2e7e1a94717d792dbb",
+ "version": "1.15.0",
+ "game": "game-1.15.0.zip",
+ "game_sha256": "b6dff1c6f1709fcbf5e6ecbcde6d61b10880d832a8668c8bc876164ec65d3400",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Diagnóstico de desempenho na tecla F4 (mede quais partes do cenário pesam no seu computador)."
+ "notes": "Removida a atualização 'Vale mais vivo' (ciclo de dia e noite, chuva e névoa, moradores andando, corvos e enfeites da vila) para a Vigília voltar a rodar leve."
 }
