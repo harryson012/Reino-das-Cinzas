@@ -1,9 +1,9 @@
 {
- "version": "1.17.0",
- "game": "game-1.17.0.zip",
- "game_sha256": "3f15909f423cd80ec3c6509f6583844c77f4c86d41e885cd3b2ab685c5999c1f",
+ "version": "1.17.1",
+ "game": "game-1.17.1.zip",
+ "game_sha256": "601f5ed2f1ff9d57331f5112bb2f99bf384f8c125ac2e13060bd2ccb23410fe0",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Botão de atualizar nas Opções, Baú da Vigília compartilhado, identificação de itens e o escriba Irmão Tadeu, talentos no nível 15 (8 especializações com 24 habilidades), avanço com vigor, ícones 3D dos itens com retrato único para lendários, gemas empilhadas em 3, engastes limitados pela raridade, menos ouro e itens, invocações sem saque, portal some ao trocar de nível e aura ao subir de nível."
+ "notes": "Ícones de armas e escudos agora ficam de pé no inventário (cabeça do cajado, lâmina e machado para cima)."
 }
