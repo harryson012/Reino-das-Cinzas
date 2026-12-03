@@ -1,9 +1,9 @@
 {
- "version": "1.4.1",
- "game": "game-1.4.1.zip",
- "game_sha256": "d8ad47f9d2e422464df30f5e856cc4a4206d50a17e89a85539692cc5f95f4789",
- "launcher": "1.4.0",
+ "version": "1.5.0",
+ "game": "game-1.5.0.zip",
+ "game_sha256": "637567257c028a3e556a39c994c928072c914c2926485819bee8c394fd6e7cd7",
+ "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
- "exe_sha256": "761ced1eb76098b6000795e491f9354c9f0b6b1c8c40a465ac2651f3a97be76b",
- "notes": "Apagar e sobrescrever saves corrigidos; criaturas voadoras caem ao morrer; Baldit com máscara de ferro e correntes; armas na posição natural."
+ "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
+ "notes": "O jogo agora pode ser instalado: atalhos no Menu Iniciar e na Área de Trabalho, e desinstalação pelas Configurações do Windows."
 }
