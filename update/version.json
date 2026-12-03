@@ -1,9 +1,9 @@
 {
- "version": "1.5.0",
- "game": "game-1.5.0.zip",
- "game_sha256": "637567257c028a3e556a39c994c928072c914c2926485819bee8c394fd6e7cd7",
+ "version": "1.5.1",
+ "game": "game-1.5.1.zip",
+ "game_sha256": "16a9d73cd350be206d70cf74774d30e6a290ca9f9f365c1592cacd6930146c30",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "O jogo agora pode ser instalado: atalhos no Menu Iniciar e na Área de Trabalho, e desinstalação pelas Configurações do Windows."
+ "notes": "Pontos de descanso curam só uma vez (reacendem quando você descansa em outro ponto); o portal de retorno se fecha depois que você volta por ele."
 }
