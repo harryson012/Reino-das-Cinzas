@@ -1,9 +1,9 @@
 {
- "version": "1.13.0",
- "game": "game-1.13.0.zip",
- "game_sha256": "753d1e90fb40075ef7ef2a5505ff5d05d83934a0466510cf37d01aa6b2b190bf",
+ "version": "1.13.1",
+ "game": "game-1.13.1.zip",
+ "game_sha256": "78b8b705a740fdbb6ca9d645500381cb4d6347da651f1f4467d8df9834b85f18",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Salvamento contínuo do mundo (itens no chão, monstros derrotados e mapas ficam como estavam; só a morte reinicia), cópia dos saves em arquivo no disco, poções empilháveis (até 5 por espaço) e meteoros caindo do céu na Chuva de Meteoros."
+ "notes": "Vila mais leve: objetos fora da tela não são desenhados, minimapa sem engasgos, salvamento automático grava só o que mudou e a qualidade automática não oscila mais."
 }
