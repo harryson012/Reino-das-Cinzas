@@ -1,9 +1,9 @@
 {
- "version": "1.9.0",
- "game": "game-1.9.0.zip",
- "game_sha256": "623052480520af2cc9c0f9e657ceb9f1053dc8097ec28a0340a44fe96801e73a",
+ "version": "1.10.0",
+ "game": "game-1.10.0.zip",
+ "game_sha256": "030dba571bb7688a1092bb3c8f1fd670098df65759edcc75fe3ccbc8397c85c3",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Ao morrer você volta à Vigília e as áreas cujo chefe ainda vive se enchem de criaturas outra vez. Regeneração natural de vida e mana (mais rápida fora de combate). Inimigos agora envenenam e causam sangramento: veneno só sai com Antídoto, sangramento com qualquer cura, e nenhum dos dois mata. Novo ataque com cajado para o Mago."
+ "notes": "Cenas de entrada e música própria para cada chefe, sons mais encorpados, Fendas da Ruína (fim de jogo com níveis crescentes), 15 peças de conjunto em 5 conjuntos, 23 conquistas e estatísticas, suporte a controle, minimapa, dicas de primeira vez e novas opções de acessibilidade."
 }
