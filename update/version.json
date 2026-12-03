@@ -1,9 +1,9 @@
 {
- "version": "1.17.1",
- "game": "game-1.17.1.zip",
- "game_sha256": "601f5ed2f1ff9d57331f5112bb2f99bf384f8c125ac2e13060bd2ccb23410fe0",
+ "version": "1.17.2",
+ "game": "game-1.17.2.zip",
+ "game_sha256": "b04fce1aced8bc35ccb1790bc8d2905e993b68840e4ad4e66f3477b1996ee950",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Ícones de armas e escudos agora ficam de pé no inventário (cabeça do cajado, lâmina e machado para cima)."
+ "notes": "Escudos mostram a frente, roupas ficam de pé no inventário e os lendários voltam a ter retrato 3D."
 }
