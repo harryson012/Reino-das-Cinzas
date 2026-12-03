@@ -1,9 +1,9 @@
 {
- "version": "1.11.1",
- "game": "game-1.11.1.zip",
- "game_sha256": "77965bbcde2855337df1d7ab830052da115f8b2beb179e9fc28d0e3bcfa55608",
+ "version": "1.12.0",
+ "game": "game-1.12.0.zip",
+ "game_sha256": "6bea4b0e6e8cc5f95e04227a91a517b6c54ca9a8c60ebfa6ce65369dced56512",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Desempenho: nova opção de qualidade gráfica (Automática, Alta, Média e Baixa) que se ajusta sozinha à velocidade do computador, personagens 25% mais leves, menos luzes calculadas por pixel nas qualidades menores, minimapa muito mais rápido e pessoas fora da tela não são mais desenhadas."
+ "notes": "O jogo agora reabre exatamente onde você salvou: mesma fase, mesma posição, mesma vida e mana, monstros que já morreram continuam mortos, baús abertos e itens no chão como estavam. Salva automaticamente ao derrotar um chefe e ao fechar o jogo."
 }
