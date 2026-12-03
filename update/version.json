@@ -1,9 +1,9 @@
 {
- "version": "1.19.0",
- "game": "game-1.19.0.zip",
- "game_sha256": "03d655cf7120201623926dac2659f3d0104c19130ff8fc4cf72ad3b0801b1852",
+ "version": "1.20.0",
+ "game": "game-1.20.0.zip",
+ "game_sha256": "28d7a4da94fca43ccfd0ed7c8f1a94fb6c087224ad2e13733b320a29f7f2771c",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Glifos nas habilidades, armas elementais, dificuldade Tormento, pesca com minigame, casa com troféus, marcas de armadilha no chão, escudeiros, chefes secretos, mini-chefes errantes, ninhos, fragmentos lendários, trilha por região e ato, conquistas com capas/auras/títulos e estatísticas da jornada"
+ "notes": "Gráficos: sombras pela tocha mais próxima, brilho (bloom), neblina rasteira e raios de luz, equipamento visível no personagem, capa com balanço, brilho e rastro de armas lendárias, retratos 3D nos diálogos, cambaleio e manqueira dos monstros, mortes por elemento, visual próprio de errantes e chefes secretos, chão com relevo/musgo/poças, água animada, casa mobiliada com manequim e quadros, janelas que acendem à noite, pôr do sol e noite mais marcados, vaga-lumes, barris/caixas/pilares que quebram, novas opções de qualidade"
 }
