@@ -1,9 +1,9 @@
 {
- "version": "1.15.1",
- "game": "game-1.15.1.zip",
- "game_sha256": "790a616e92821605222af0475d4bb40eaede91fef1ba254fcaf9919f5a6cae0d",
+ "version": "1.16.0",
+ "game": "game-1.16.0.zip",
+ "game_sha256": "373e09141a8f0d6c902bafdcad92a71fbfba9d9a2c5798f497c958fc4a82d1f3",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Vale mais vivo de volta e FPS da vila corrigido: os modelos dos personagens eram convertidos pelo Direct3D a cada quadro; agora a conversão é feita uma única vez ao carregar."
+ "notes": "Rolamento (V), elites com afixos, comparação de itens lado a lado, filtro de itens no chão, eventos nas masmorras, pescaria e ervas com poções da Laura, sombras reais na qualidade Alta, impacto dos golpes, música de combate, passos e sons noturnos."
 }
