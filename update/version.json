@@ -1,9 +1,9 @@
 {
- "version": "1.11.0",
- "game": "game-1.11.0.zip",
- "game_sha256": "8cf461a3a1c2f26740c6f261f4b4affcc9abb0468a3bc599177abdc52a0633a4",
+ "version": "1.11.1",
+ "game": "game-1.11.1.zip",
+ "game_sha256": "77965bbcde2855337df1d7ab830052da115f8b2beb179e9fc28d0e3bcfa55608",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Sete criaturas misturadas (Diabrete Alado, Cavaleiro de Kauã montado no dracônico, Sacerdote Possuído e outras), engastes com gemas e runas e 7 palavras rúnicas, dia e noite com chuva e névoa, a Vigília que cresce com a história e pedidos dos moradores."
+ "notes": "Desempenho: nova opção de qualidade gráfica (Automática, Alta, Média e Baixa) que se ajusta sozinha à velocidade do computador, personagens 25% mais leves, menos luzes calculadas por pixel nas qualidades menores, minimapa muito mais rápido e pessoas fora da tela não são mais desenhadas."
 }
