@@ -1,9 +1,9 @@
 {
- "version": "1.16.0",
- "game": "game-1.16.0.zip",
- "game_sha256": "373e09141a8f0d6c902bafdcad92a71fbfba9d9a2c5798f497c958fc4a82d1f3",
+ "version": "1.17.0",
+ "game": "game-1.17.0.zip",
+ "game_sha256": "3f15909f423cd80ec3c6509f6583844c77f4c86d41e885cd3b2ab685c5999c1f",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Rolamento (V), elites com afixos, comparação de itens lado a lado, filtro de itens no chão, eventos nas masmorras, pescaria e ervas com poções da Laura, sombras reais na qualidade Alta, impacto dos golpes, música de combate, passos e sons noturnos."
+ "notes": "Botão de atualizar nas Opções, Baú da Vigília compartilhado, identificação de itens e o escriba Irmão Tadeu, talentos no nível 15 (8 especializações com 24 habilidades), avanço com vigor, ícones 3D dos itens com retrato único para lendários, gemas empilhadas em 3, engastes limitados pela raridade, menos ouro e itens, invocações sem saque, portal some ao trocar de nível e aura ao subir de nível."
 }
