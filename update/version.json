@@ -1,9 +1,9 @@
 {
- "version": "1.14.1",
- "game": "game-1.14.1.zip",
- "game_sha256": "75aa7c14057d4894eb3129be48841639c66ec759574ec0dc234f5d0256a9f8e6",
+ "version": "1.14.2",
+ "game": "game-1.14.2.zip",
+ "game_sha256": "f1189ce1c481806c4c712d88b0e15e9a8525318ae98cbc2e7e1a94717d792dbb",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Vila mais leve: troncos das árvores simplificados (metade dos triângulos), qualidade automática reage mais cedo e medidor de quadros no F3."
+ "notes": "Diagnóstico de desempenho na tecla F4 (mede quais partes do cenário pesam no seu computador)."
 }
