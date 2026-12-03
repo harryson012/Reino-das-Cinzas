@@ -1,9 +1,9 @@
 {
- "version": "1.17.2",
- "game": "game-1.17.2.zip",
- "game_sha256": "b04fce1aced8bc35ccb1790bc8d2905e993b68840e4ad4e66f3477b1996ee950",
+ "version": "1.18.0",
+ "game": "game-1.18.0.zip",
+ "game_sha256": "58b7ff386702180983b40af743f787b95433b29924ee0f49fa706034b58e619a",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Escudos mostram a frente, roupas ficam de pé no inventário e os lendários voltam a ter retrato 3D."
+ "notes": "Bloquear e aparar (X), golpe carregado (G ou botão do meio), resistências a fogo, gelo, veneno, raio e sombra, fases visuais dos chefes, botão Organizar na mochila e no baú, quadros ilustrados entre capítulos, vozes dos personagens e clima por região (neve, cinzas, névoa)."
 }
