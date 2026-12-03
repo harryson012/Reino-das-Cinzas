@@ -1,9 +1,9 @@
 {
- "version": "1.21.0",
- "game": "game-1.21.0.zip",
- "game_sha256": "31c285f498f308d4253ab65825df3ca260f07fe13a816fa8dd13994d1b4c55cb",
- "launcher": "1.13.0",
+ "version": "1.22.0",
+ "game": "game-1.22.0.zip",
+ "game_sha256": "159bae409bf517e99fec9459064038fddd0d025bf9a208e60f0f87c672e77a3a",
+ "launcher": "1.22.0",
  "exe": "ReinoDasCinzas.exe",
- "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Inimigos em grupo (curandeiros curam e ficam atrás, arqueiros recuam, escudeiros protegem quem atira), chefes que se adaptam à habilidade ou elemento repetido, comparação de itens com DPS e veredito + seta verde nos itens melhores, Taverna do Corvo Bêbado com dados e Vinte-e-Um, som 3D com direção, distância e paredes"
+ "exe_sha256": "590013137abc82469009569419d4b12b4e604d9f57fb44620d8426566b43ea1b",
+ "notes": "Botão Procurar atualização no menu inicial: procura, baixa e instala a versão nova; janela de Novidades abre sozinha depois de atualizar, com tudo o que mudou desde a sua versão; botão Novidades no menu inicial com o histórico de versões; instalador novo"
 }
