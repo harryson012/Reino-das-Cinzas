@@ -1,9 +1,9 @@
 {
- "version": "1.18.0",
- "game": "game-1.18.0.zip",
- "game_sha256": "58b7ff386702180983b40af743f787b95433b29924ee0f49fa706034b58e619a",
+ "version": "1.19.0",
+ "game": "game-1.19.0.zip",
+ "game_sha256": "03d655cf7120201623926dac2659f3d0104c19130ff8fc4cf72ad3b0801b1852",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Bloquear e aparar (X), golpe carregado (G ou botão do meio), resistências a fogo, gelo, veneno, raio e sombra, fases visuais dos chefes, botão Organizar na mochila e no baú, quadros ilustrados entre capítulos, vozes dos personagens e clima por região (neve, cinzas, névoa)."
+ "notes": "Glifos nas habilidades, armas elementais, dificuldade Tormento, pesca com minigame, casa com troféus, marcas de armadilha no chão, escudeiros, chefes secretos, mini-chefes errantes, ninhos, fragmentos lendários, trilha por região e ato, conquistas com capas/auras/títulos e estatísticas da jornada"
 }
