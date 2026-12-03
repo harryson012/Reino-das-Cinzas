@@ -1,9 +1,9 @@
 {
- "version": "1.6.0",
- "game": "game-1.6.0.zip",
- "game_sha256": "79d4f17d696dcd8ba5f72e6a4d3699ce92f19f3f63f580d97cedc5c7d91dee5f",
+ "version": "1.7.0",
+ "game": "game-1.7.0.zip",
+ "game_sha256": "bfe1ce786ca7a1d625932c5a13948a7c127bbd2d58fd9510f9b04f496b6cf74c",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Vila com casas medievais, floresta com árvores e rochas novas, túmulos no cemitério, oficinas dos NPCs decoradas, novos visuais para Espectros, Ecos Sombrios, Carcereiros e Carniçais, e o Mago com chapéu, túnica, capa e cajado arcano."
+ "notes": "Morcegos com modelo novo, masmorras decoradas (caixões, altares, urnas, estantes, catres e correntes), aldeões andando pela Vigília e corvos sobrevoando a vila e a floresta."
 }
