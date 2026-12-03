@@ -1,9 +1,9 @@
 {
- "version": "1.12.0",
- "game": "game-1.12.0.zip",
- "game_sha256": "6bea4b0e6e8cc5f95e04227a91a517b6c54ca9a8c60ebfa6ce65369dced56512",
- "launcher": "1.5.0",
+ "version": "1.13.0",
+ "game": "game-1.13.0.zip",
+ "game_sha256": "753d1e90fb40075ef7ef2a5505ff5d05d83934a0466510cf37d01aa6b2b190bf",
+ "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
- "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "O jogo agora reabre exatamente onde você salvou: mesma fase, mesma posição, mesma vida e mana, monstros que já morreram continuam mortos, baús abertos e itens no chão como estavam. Salva automaticamente ao derrotar um chefe e ao fechar o jogo."
+ "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
+ "notes": "Salvamento contínuo do mundo (itens no chão, monstros derrotados e mapas ficam como estavam; só a morte reinicia), cópia dos saves em arquivo no disco, poções empilháveis (até 5 por espaço) e meteoros caindo do céu na Chuva de Meteoros."
 }
