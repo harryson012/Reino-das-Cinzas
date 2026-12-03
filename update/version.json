@@ -1,9 +1,9 @@
 {
- "version": "1.14.0",
- "game": "game-1.14.0.zip",
- "game_sha256": "008cb90908ca7466f487fe96a0928c52a79e3018eaee5fa2d743092fd0952c06",
+ "version": "1.14.1",
+ "game": "game-1.14.1.zip",
+ "game_sha256": "75aa7c14057d4894eb3129be48841639c66ec759574ec0dc234f5d0256a9f8e6",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Itens no chão com modelos próprios: cajados, espadas, machados, arcos, escudos, poções em frascos com a cor do líquido, armaduras, elmos, luvas, botas, anéis, amuletos, orbes, gemas e runas."
+ "notes": "Vila mais leve: troncos das árvores simplificados (metade dos triângulos), qualidade automática reage mais cedo e medidor de quadros no F3."
 }
