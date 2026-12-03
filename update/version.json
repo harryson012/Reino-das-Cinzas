@@ -1,9 +1,9 @@
 {
- "version": "1.15.0",
- "game": "game-1.15.0.zip",
- "game_sha256": "b6dff1c6f1709fcbf5e6ecbcde6d61b10880d832a8668c8bc876164ec65d3400",
+ "version": "1.15.1",
+ "game": "game-1.15.1.zip",
+ "game_sha256": "790a616e92821605222af0475d4bb40eaede91fef1ba254fcaf9919f5a6cae0d",
  "launcher": "1.13.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f889c04507622a0e89449bc42a1ac1dc2ef67517c368f30c5028a9fceeecbb8a",
- "notes": "Removida a atualização 'Vale mais vivo' (ciclo de dia e noite, chuva e névoa, moradores andando, corvos e enfeites da vila) para a Vigília voltar a rodar leve."
+ "notes": "Vale mais vivo de volta e FPS da vila corrigido: os modelos dos personagens eram convertidos pelo Direct3D a cada quadro; agora a conversão é feita uma única vez ao carregar."
 }
