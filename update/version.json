@@ -1,9 +1,9 @@
 {
- "version": "1.8.0",
- "game": "game-1.8.0.zip",
- "game_sha256": "e911a129e5af0fddaf066de9dd6dfa42b13e946783bd9b508237668765019da8",
+ "version": "1.9.0",
+ "game": "game-1.9.0.zip",
+ "game_sha256": "623052480520af2cc9c0f9e657ceb9f1053dc8097ec28a0340a44fe96801e73a",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Capítulos 2 a 7 completos: Escadaria Sem Fundo, Raízes Profundas, Cidade Sem Nome, Fortaleza de Corvhal, Domínio da Ruína e Coração da Presença. Seis novos chefes com ataques próprios (Ivar, Ysolda, o Rei Sem Nome, Henricus e Kauã em duas formas), 22 novos lendários, criaturas novas e três finais."
+ "notes": "Ao morrer você volta à Vigília e as áreas cujo chefe ainda vive se enchem de criaturas outra vez. Regeneração natural de vida e mana (mais rápida fora de combate). Inimigos agora envenenam e causam sangramento: veneno só sai com Antídoto, sangramento com qualquer cura, e nenhum dos dois mata. Novo ataque com cajado para o Mago."
 }
