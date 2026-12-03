@@ -1,9 +1,9 @@
 {
- "version": "1.5.1",
- "game": "game-1.5.1.zip",
- "game_sha256": "16a9d73cd350be206d70cf74774d30e6a290ca9f9f365c1592cacd6930146c30",
+ "version": "1.6.0",
+ "game": "game-1.6.0.zip",
+ "game_sha256": "79d4f17d696dcd8ba5f72e6a4d3699ce92f19f3f63f580d97cedc5c7d91dee5f",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Pontos de descanso curam só uma vez (reacendem quando você descansa em outro ponto); o portal de retorno se fecha depois que você volta por ele."
+ "notes": "Vila com casas medievais, floresta com árvores e rochas novas, túmulos no cemitério, oficinas dos NPCs decoradas, novos visuais para Espectros, Ecos Sombrios, Carcereiros e Carniçais, e o Mago com chapéu, túnica, capa e cajado arcano."
 }

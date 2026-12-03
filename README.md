@@ -18,4 +18,4 @@ O jogo **se atualiza sozinho**: ao abrir, ele confere se há versão nova, baixa
 ## Créditos
 
 - Jogo: HarryStudios
-- Modelos 3D: [KayKit](https://kaylousberg.itch.io/) (Kay Lousberg) e [Quaternius](https://quaternius.com/) — licença CC0
+- Modelos 3D: [KayKit](https://kaylousberg.itch.io/) (Kay Lousberg), [Quaternius](https://quaternius.com/) e [Kenney](https://kenney.nl/) — licença CC0
