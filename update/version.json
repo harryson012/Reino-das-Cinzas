@@ -1,9 +1,9 @@
 {
- "version": "1.10.0",
- "game": "game-1.10.0.zip",
- "game_sha256": "030dba571bb7688a1092bb3c8f1fd670098df65759edcc75fe3ccbc8397c85c3",
+ "version": "1.11.0",
+ "game": "game-1.11.0.zip",
+ "game_sha256": "8cf461a3a1c2f26740c6f261f4b4affcc9abb0468a3bc599177abdc52a0633a4",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Cenas de entrada e música própria para cada chefe, sons mais encorpados, Fendas da Ruína (fim de jogo com níveis crescentes), 15 peças de conjunto em 5 conjuntos, 23 conquistas e estatísticas, suporte a controle, minimapa, dicas de primeira vez e novas opções de acessibilidade."
+ "notes": "Sete criaturas misturadas (Diabrete Alado, Cavaleiro de Kauã montado no dracônico, Sacerdote Possuído e outras), engastes com gemas e runas e 7 palavras rúnicas, dia e noite com chuva e névoa, a Vigília que cresce com a história e pedidos dos moradores."
 }
