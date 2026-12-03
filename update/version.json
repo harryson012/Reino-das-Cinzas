@@ -1,9 +1,9 @@
 {
- "version": "1.7.0",
- "game": "game-1.7.0.zip",
- "game_sha256": "bfe1ce786ca7a1d625932c5a13948a7c127bbd2d58fd9510f9b04f496b6cf74c",
+ "version": "1.8.0",
+ "game": "game-1.8.0.zip",
+ "game_sha256": "e911a129e5af0fddaf066de9dd6dfa42b13e946783bd9b508237668765019da8",
  "launcher": "1.5.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "b7fbefc01df9139d10bf6fd76a9770d2a60de2fdd2bc58bd4ba0b65772e1ba8b",
- "notes": "Morcegos com modelo novo, masmorras decoradas (caixões, altares, urnas, estantes, catres e correntes), aldeões andando pela Vigília e corvos sobrevoando a vila e a floresta."
+ "notes": "Capítulos 2 a 7 completos: Escadaria Sem Fundo, Raízes Profundas, Cidade Sem Nome, Fortaleza de Corvhal, Domínio da Ruína e Coração da Presença. Seis novos chefes com ataques próprios (Ivar, Ysolda, o Rei Sem Nome, Henricus e Kauã em duas formas), 22 novos lendários, criaturas novas e três finais."
 }
