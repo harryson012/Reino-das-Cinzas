@@ -1,9 +1,9 @@
 {
- "version": "1.31.0",
- "game": "game-1.31.0.zip",
- "game_sha256": "e4413426eed2ac1bd20c4348d20bf6df37d0681be8dca86a1907d913534b9134",
+ "version": "1.32.0",
+ "game": "game-1.32.0.zip",
+ "game_sha256": "5ae16d00c14782c2ba2cde67f08ac6a93d287706835af078cf19729754358099",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "71 armas novas: cada espada, adaga e martelo tem o próprio modelo, na mão e no chão; Criaturas novas animadas: Aranha Tumular, Rato Pestilento, Vespa Gigante, Serpente do Musgo e Sapo do Pântano; Moradores medievais novos andando pela Vigília; Montanhas nevadas no horizonte da vila e da floresta; Vozes de combate: gemidos de dor, esforço nos golpes e gritos de morte; Tela de Créditos no menu inicial"
+ "notes": "24 habilidades novas nas árvores (6 por classe), liberadas por nível e pontos no caminho; Habilidades de arma para qualquer classe: espada, adagas, martelo, cajado/varinha, arco e machado, na tecla B (remapeável); Novos efeitos: projéteis teleguiados e bumerangue, saltos, fissuras, correntes, armadilhas, totens, órbitas, marcas, escudos e bônus temporários; 15 animações novas do herói para as habilidades"
 }
