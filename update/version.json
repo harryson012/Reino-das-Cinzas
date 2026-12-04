@@ -1,9 +1,9 @@
 {
- "version": "1.32.2",
- "game": "game-1.32.2.zip",
- "game_sha256": "7cb840bc9f841af58a87348fb245e8da618fce6668748d536c643394e48ea43d",
+ "version": "1.32.3",
+ "game": "game-1.32.3.zip",
+ "game_sha256": "973545f456923898e4668c552bd2bf3d3fa51726853a07840a7982900ac90b37",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Descarga Arcana não empurra mais os inimigos; Toda morte custa 10% da experiência do nível atual, em qualquer dificuldade, mas o herói nunca perde nível"
+ "notes": "Projéteis arcanos (Descarga Arcana e o ataque normal de cajado e varinha) não empurram, não fazem o inimigo cambalear e não arremessam o corpo"
 }
