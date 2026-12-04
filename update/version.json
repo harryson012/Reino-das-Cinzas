@@ -1,9 +1,9 @@
 {
- "version": "1.32.0",
- "game": "game-1.32.0.zip",
- "game_sha256": "5ae16d00c14782c2ba2cde67f08ac6a93d287706835af078cf19729754358099",
+ "version": "1.32.1",
+ "game": "game-1.32.1.zip",
+ "game_sha256": "8c75acb24c82b92a2dd5accf2bc8aad7f13f58aca1e5fdb50e9f0d1166fd4c8a",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "24 habilidades novas nas árvores (6 por classe), liberadas por nível e pontos no caminho; Habilidades de arma para qualquer classe: espada, adagas, martelo, cajado/varinha, arco e machado, na tecla B (remapeável); Novos efeitos: projéteis teleguiados e bumerangue, saltos, fissuras, correntes, armadilhas, totens, órbitas, marcas, escudos e bônus temporários; 15 animações novas do herói para as habilidades"
+ "notes": "Mago: Descarga Arcana com menos dano base e metade da escala de Inteligência; Mago: Esferas Guardiãs com cerca de 40% menos dano; Mago: todas as habilidades custam 35% mais energia"
 }
