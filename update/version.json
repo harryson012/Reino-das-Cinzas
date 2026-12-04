@@ -1,9 +1,9 @@
 {
- "version": "1.32.1",
- "game": "game-1.32.1.zip",
- "game_sha256": "8c75acb24c82b92a2dd5accf2bc8aad7f13f58aca1e5fdb50e9f0d1166fd4c8a",
+ "version": "1.32.2",
+ "game": "game-1.32.2.zip",
+ "game_sha256": "7cb840bc9f841af58a87348fb245e8da618fce6668748d536c643394e48ea43d",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Mago: Descarga Arcana com menos dano base e metade da escala de Inteligência; Mago: Esferas Guardiãs com cerca de 40% menos dano; Mago: todas as habilidades custam 35% mais energia"
+ "notes": "Descarga Arcana não empurra mais os inimigos; Toda morte custa 10% da experiência do nível atual, em qualquer dificuldade, mas o herói nunca perde nível"
 }
