@@ -1,9 +1,9 @@
 {
- "version": "1.23.0",
- "game": "game-1.23.0.zip",
- "game_sha256": "39748a6f1709b7fbab9b22dac1d5d449643bf22d60d0416cdda874f4a897dfee",
+ "version": "1.24.0",
+ "game": "game-1.24.0.zip",
+ "game_sha256": "991cadd2fa0bcab62e5e327af3c91d3adb03b4e1e4225f724bfe4b4eec6f228d",
  "launcher": "1.22.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "590013137abc82469009569419d4b12b4e604d9f57fb44620d8426566b43ea1b",
- "notes": "Monstros acompanham o seu nível: sobem até perto dele quando você evolui; cada chefe da história derrotado deixa os monstros 1 nível acima e 6% mais fortes; monstros já existentes nos mapas sobem ao você voltar; ninhos explodem em pedaços sem deixar corpo; comparação de itens sem o selo Melhor/Pior e sem a seta verde no inventário"
+ "notes": "Áreas acima do seu nível dão mais experiência e itens raros (aviso ao entrar); chefes muito abaixo do seu nível têm menos vida e ganham uma 4ª fase com reforços; variantes regionais de monstros (do Musgo, do Gelo, das Brasas, Sepulcral, Profanado, da Sombra e outras) com visual e efeito próprios; conjuntos de classe com 5 peças, brilho na armadura e uma mecânica nova com o conjunto completo; desafios cronometrados nos estandartes das masmorras; fogueiras de acampamento que salvam e curam 40% uma vez por visita; pedido do dia do Bartô; mural de recados na Vigília; registro de combate (tecla L); tela de morte com análise e dicas; relatório de desempenho e erros nas Opções; a taverna agora é uma casa aberta com balcão, mesas e barris"
 }
