@@ -1,9 +1,9 @@
 {
- "version": "1.22.0",
- "game": "game-1.22.0.zip",
- "game_sha256": "159bae409bf517e99fec9459064038fddd0d025bf9a208e60f0f87c672e77a3a",
+ "version": "1.23.0",
+ "game": "game-1.23.0.zip",
+ "game_sha256": "39748a6f1709b7fbab9b22dac1d5d449643bf22d60d0416cdda874f4a897dfee",
  "launcher": "1.22.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "590013137abc82469009569419d4b12b4e604d9f57fb44620d8426566b43ea1b",
- "notes": "Botão Procurar atualização no menu inicial: procura, baixa e instala a versão nova; janela de Novidades abre sozinha depois de atualizar, com tudo o que mudou desde a sua versão; botão Novidades no menu inicial com o histórico de versões; instalador novo"
+ "notes": "Monstros acompanham o seu nível: sobem até perto dele quando você evolui; cada chefe da história derrotado deixa os monstros 1 nível acima e 6% mais fortes; monstros já existentes nos mapas sobem ao você voltar; ninhos explodem em pedaços sem deixar corpo; comparação de itens sem o selo Melhor/Pior e sem a seta verde no inventário"
 }
