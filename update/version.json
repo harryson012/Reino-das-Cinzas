@@ -1,9 +1,9 @@
 {
- "version": "1.30.0",
- "game": "game-1.30.0.zip",
- "game_sha256": "80b6b87259c6667aff8797e06a717bcf222eabe0616855398fe73af2a0bba7cc",
+ "version": "1.31.0",
+ "game": "game-1.31.0.zip",
+ "game_sha256": "321ee16fa8d27ff05dfac32de27da20ae0cc3e1a5a2e14f20fb817e6b0825b51",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Fazenda na Vigília: celeiro, silo, moinho, galinheiro, cercas e feno; Carroças, caixotes, barris e escada pela vila; Celeiro abandonado e caixa d'água perto da Vila Abandonada na Floresta; Teias de aranha, crânios, moedas, mesas, espadas na parede e estátuas equestres nas masmorras; Morcego Sanguessuga com modelo novo e asas animadas"
+ "notes": "71 armas novas: cada espada, adaga e martelo tem o próprio modelo, na mão e no chão; Criaturas novas animadas: Aranha Tumular, Rato Pestilento, Vespa Gigante, Serpente do Musgo e Sapo do Pântano; Moradores medievais novos andando pela Vigília; Montanhas nevadas no horizonte da vila e da floresta; Vozes de combate: gemidos de dor, esforço nos golpes e gritos de morte; Tela de Créditos no menu inicial"
 }
