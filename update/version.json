@@ -1,9 +1,9 @@
 {
- "version": "1.25.0",
- "game": "game-1.25.0.zip",
- "game_sha256": "65501805217dac0df33e8261042c1742dba77a99e5df76c67fa08f7c9682e173",
+ "version": "1.26.0",
+ "game": "game-1.26.0.zip",
+ "game_sha256": "de541fb33cf2009d438f48f7de8c001734b881ab352891d8be572c237e73cafd",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Sem grama dentro da taverna e da casa; ícones no mapa para estandartes, fogueiras, altares, mural, taverna e encontros; área perigosa no mapa e na lista de viagem; lobisomens e espectros à noite; clima que muda o combate (nevasca, calor da ruína, chuva); encontros raros (mercador ferido, cavaleiro que pede duelo, carroça tombada); altares de bênção com escolha entre duas; pássaros que voam quando você chega perto; reputação com recompensas, cenas e o nível Heroína da Vigília; Lírio, o bardo da taverna, com histórias que dão pistas de segredos; música própria da taverna e da casa; faixas de evento para chefes, desafios, conquistas e encontros; vender e desmontar em massa; nível necessário nos itens com quantos níveis faltam; sangue e marcas nas paredes; poeira em baús, golpes fortes e quedas; sons de ambiente por sala; áreas vizinhas preparadas em segundo plano para trocar de área mais rápido; verificação e reparo dos arquivos do jogo nas Opções"
+ "notes": "Aparência do herói no novo jogo (cor do cabelo, pele, penteado e cicatriz); prólogo jogável de cada classe; montaria (cavalo no estábulo ou lobo domado) para a vila e a floresta, tecla H; Banco da Vigília com rendimento e ouro protegido da morte; mercado com preços que caem quando você vende muito do mesmo tipo; áreas que se recuperam depois do chefe; Mapa do Vale desenhado à mão, tecla N; retrato 3D na ficha; tela de carregamento ilustrada; câmera próxima, tecla Z; mira assistida opcional; pausa automática ao trocar de janela; leitura em voz alta de diálogos e itens"
 }
