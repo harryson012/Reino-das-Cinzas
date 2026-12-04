@@ -1,9 +1,9 @@
 {
- "version": "1.28.0",
- "game": "game-1.28.0.zip",
- "game_sha256": "3fc6db3f164d53ac1ae6668dd3546fe387af7a0e90751f27f419720456614bd5",
+ "version": "1.29.0",
+ "game": "game-1.29.0.zip",
+ "game_sha256": "ac234cf14cba5690c03f2f5c67c7c3e382fd94779825293ab6a2a5b43ac6af96",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Cavaleiro agora olha para a frente da montaria (cavalo e lobo); Herói sentado mais centralizado na sela"
+ "notes": "Nova pose de cavaleiro: pernas abertas em volta da montaria, mãos nas rédeas; Corpo do cavaleiro inclina e balança no ritmo do galope"
 }
