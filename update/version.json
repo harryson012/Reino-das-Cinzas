@@ -1,9 +1,9 @@
 {
- "version": "1.24.0",
- "game": "game-1.24.0.zip",
- "game_sha256": "991cadd2fa0bcab62e5e327af3c91d3adb03b4e1e4225f724bfe4b4eec6f228d",
- "launcher": "1.22.0",
+ "version": "1.25.0",
+ "game": "game-1.25.0.zip",
+ "game_sha256": "65501805217dac0df33e8261042c1742dba77a99e5df76c67fa08f7c9682e173",
+ "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
- "exe_sha256": "590013137abc82469009569419d4b12b4e604d9f57fb44620d8426566b43ea1b",
- "notes": "Áreas acima do seu nível dão mais experiência e itens raros (aviso ao entrar); chefes muito abaixo do seu nível têm menos vida e ganham uma 4ª fase com reforços; variantes regionais de monstros (do Musgo, do Gelo, das Brasas, Sepulcral, Profanado, da Sombra e outras) com visual e efeito próprios; conjuntos de classe com 5 peças, brilho na armadura e uma mecânica nova com o conjunto completo; desafios cronometrados nos estandartes das masmorras; fogueiras de acampamento que salvam e curam 40% uma vez por visita; pedido do dia do Bartô; mural de recados na Vigília; registro de combate (tecla L); tela de morte com análise e dicas; relatório de desempenho e erros nas Opções; a taverna agora é uma casa aberta com balcão, mesas e barris"
+ "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
+ "notes": "Sem grama dentro da taverna e da casa; ícones no mapa para estandartes, fogueiras, altares, mural, taverna e encontros; área perigosa no mapa e na lista de viagem; lobisomens e espectros à noite; clima que muda o combate (nevasca, calor da ruína, chuva); encontros raros (mercador ferido, cavaleiro que pede duelo, carroça tombada); altares de bênção com escolha entre duas; pássaros que voam quando você chega perto; reputação com recompensas, cenas e o nível Heroína da Vigília; Lírio, o bardo da taverna, com histórias que dão pistas de segredos; música própria da taverna e da casa; faixas de evento para chefes, desafios, conquistas e encontros; vender e desmontar em massa; nível necessário nos itens com quantos níveis faltam; sangue e marcas nas paredes; poeira em baús, golpes fortes e quedas; sons de ambiente por sala; áreas vizinhas preparadas em segundo plano para trocar de área mais rápido; verificação e reparo dos arquivos do jogo nas Opções"
 }
