@@ -1,9 +1,9 @@
 {
- "version": "1.27.0",
- "game": "game-1.27.0.zip",
- "game_sha256": "f10b327719d5bbad17f57f9f159cf9adc6421b671dd600ff632a91f391f619b6",
+ "version": "1.28.0",
+ "game": "game-1.28.0.zip",
+ "game_sha256": "3fc6db3f164d53ac1ae6668dd3546fe387af7a0e90751f27f419720456614bd5",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Montarias novas: cavalo e lobo modelados de verdade (low-poly, com ossos e animações de parado e galope), e o herói agora monta sentado na sela; fogueiras de acampamento acesas com chama; pontos de descanso continuam acesos depois de usados (o nome avisa quando já curaram); itens lendários caem com menos frequência"
+ "notes": "Cavaleiro agora olha para a frente da montaria (cavalo e lobo); Herói sentado mais centralizado na sela"
 }
