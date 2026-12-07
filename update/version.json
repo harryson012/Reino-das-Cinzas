@@ -1,9 +1,9 @@
 {
- "version": "1.32.3",
- "game": "game-1.32.3.zip",
- "game_sha256": "973545f456923898e4668c552bd2bf3d3fa51726853a07840a7982900ac90b37",
+ "version": "1.33.0",
+ "game": "game-1.33.0.zip",
+ "game_sha256": "1c4af1affee6ed940018a2f369dcc681b58ad22f1fe4156aa694c90b2bafcf62",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Projéteis arcanos (Descarga Arcana e o ataque normal de cajado e varinha) não empurram, não fazem o inimigo cambalear e não arremessam o corpo"
+ "notes": "Marcas no chão das habilidades agora são círculos que somem do centro para a borda; Ferreiro: botão para renovar o estoque (pago) e ícones maiores nas lojas; Inimigos que atiram continuam atirando quando você chega perto; Golpe carregado do Mago gasta energia (8 a 18) e causa de 2x a 4x o ataque normal; Altares com cristal girando, anéis de luz e faíscas; O baú das ondas não se revela mais pelo nome nem pela luz vermelha; Mais fácil passar o mouse sobre inimigos para ver nome, fraquezas e resistências; Mira inteligente: habilidade mirada longe de todos vai no inimigo mais perto do cursor; Rato Coletor à venda com a Laura (1.200 de ouro): recolhe as moedas perto de você; Bordas da tela ficam vermelhas com menos de 25% de vida; Ninguém se move nem ataca durante a tela de carregamento"
 }
