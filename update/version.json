@@ -1,9 +1,9 @@
 {
- "version": "1.34.0",
- "game": "game-1.34.0.zip",
- "game_sha256": "506610f2a71ab0bb04d41a2283a63a89e659121ac566ff41f227955930f81c03",
+ "version": "1.35.0",
+ "game": "game-1.35.0.zip",
+ "game_sha256": "e2432d5394bd6d2eaf9e0f224f50cd87ed9a3738f9f4cdd465b543c9f0f4d9ad",
  "launcher": "1.25.0",
  "exe": "ReinoDasCinzas.exe",
  "exe_sha256": "f176edce0fd9c0948455e224afb2278ad6c3fb2cb5708c02ed60a5aadbabd40c",
- "notes": "Gotas de sangue em inimigos que sangram; habilidades de área grande sacodem a câmera; comparação de equipamento só com números (sem setas); noite: ouro +30% e inimigos mais fortes a cada noite (até 3); névoa e chuva mais densas."
+ "notes": "Corrigido: a taverna não muda mais de lugar (nem com o crescimento da Vigília, nem ao carregar um save) e as paredes invisíveis de montagens antigas são removidas ao carregar."
 }
